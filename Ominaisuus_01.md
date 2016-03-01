@@ -12,8 +12,8 @@ Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharet
 
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
-* [Use Case 1](link to use case)
-* [Use Case 1](link to use case)
+* [Kayttotapaus_01](Kayttotapaus_01)
+
 
 
 ### Alustavat käyttäjätarinat (User Storys)
