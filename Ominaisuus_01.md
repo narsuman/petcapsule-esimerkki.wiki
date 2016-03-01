@@ -1,4 +1,4 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus 01
 
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
